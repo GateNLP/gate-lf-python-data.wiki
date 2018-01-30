@@ -15,4 +15,6 @@ vocab.stoi["word1"] # returns 3
 vocab.stoi.get("word2") # returns 2
 vocab.stoi.get("<PAD>") # returns 0
 vocab.itos[2] # returns "word2"
+vocab.string2onehot("word2") # returns [0.0, 0.0, 1.0, 0.0]
+vocab.onehot2string([0.0, 0.0, 1.0, 0.0]) # returns "word2"
 ```
