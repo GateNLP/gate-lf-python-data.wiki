@@ -6,3 +6,13 @@
   * `string2onehot(string)`: create a dense one-hot vector for the string
   * `onehot2string(vector)`: convert a dense one-hot vector to the corresponding string
 * Can add additional symbols (e.g. padding). 
+
+Usage:
+```
+map1 = {"word1": 3, "word2": 5}
+vocab = Vocab(map1,add_symbols=["<PAD>","<START>"])
+vocab.stoi["word1"] # returns 3
+vocab.stoi.get("word2") # returns 2
+vocab.stoi.get("<PAD>") # returns 0
+vocab.itos[2] # returns "word2"
+```
