@@ -1,0 +1,19 @@
+
+## Instance representation
+
+* Instances should be dictionaries instead of lists!
+  * can add new features from additional transforms (e.g. add char embedding)
+* Allennlp uses classes for everything (Field, Instance)
+  * Advantage: we have everything we need to know ABOUT the data directly available
+  * Advantage: we can have class-specific methods, yay OO!
+  * Disadvantage: not Python-y, need to remember lots of API 
+  * Alternative: "need-to-know" basis only - most of the time we simply do not care what something is.
+    Instances are just maps, handle how we use or process them by convention and possibly differently 
+    depending on situation.  The metadata is stored elsewhere, connected through just the feature name (??)
+
+## Dictionaries/vocab/embeddings
+
+* try to follow common conventions, make stuff from other libraries (GenSim, Sklearn, ..) at least usable. 
+  E.g.: dictionary filtering, then filtering / replacing based on reduced dictionary
+* Note: the replacing/filtering can be done as a transform, since we can easily add features to a dict, 
+
