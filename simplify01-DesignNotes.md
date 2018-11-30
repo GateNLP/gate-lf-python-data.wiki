@@ -16,6 +16,8 @@
 
 * try to follow common conventions, make stuff from other libraries (GenSim, Sklearn, ..) at least usable. 
   E.g.: dictionary filtering, then filtering / replacing based on reduced dictionary
+* Maybe make use of https://pytorchnlp.readthedocs.io/en/latest/source/torchnlp.text_encoders.html
+  (though this goes directly to torch tensors, so not usable with the TF backend)
 * Note: the replacing/filtering can be done as a transform, since we can easily add features to a dict, 
 
 ## Hyperparameter search, experiment logging, experiment planning etc.
