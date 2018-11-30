@@ -19,6 +19,7 @@
 * Maybe make use of https://pytorchnlp.readthedocs.io/en/latest/source/torchnlp.text_encoders.html
   (though this goes directly to torch tensors, so not usable with the TF backend)
     See also http://anie.me/On-Torchtext/
+* torchtext has vocabs and related stuff as well: https://github.com/pytorch/text#data
 * Note: the replacing/filtering can be done as a transform, since we can easily add features to a dict, 
 
 ## Hyperparameter search, experiment logging, experiment planning etc.
