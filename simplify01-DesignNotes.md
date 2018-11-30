@@ -18,3 +18,6 @@
   E.g.: dictionary filtering, then filtering / replacing based on reduced dictionary
 * Note: the replacing/filtering can be done as a transform, since we can easily add features to a dict, 
 
+## Hyperparameter search, experiment logging, experiment planning etc.
+
+* check if we should use/support some AutoML (which)
