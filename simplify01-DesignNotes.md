@@ -3,6 +3,7 @@
 
 * Instances should be dictionaries instead of lists!
   * can add new features from additional transforms (e.g. add char embedding)
+  * use feature name conventions e.g. if we pre-compute the mask for "f_1" that is is "f_1_mask"
 * Allennlp uses classes for everything (Field, Instance)
   * Advantage: we have everything we need to know ABOUT the data directly available
   * Advantage: we can have class-specific methods, yay OO!
