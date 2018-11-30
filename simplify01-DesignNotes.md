@@ -15,6 +15,9 @@
 ## Batch representation
 
 * Batch representation should be what the PytorchDataloader does by default with instances that are dictionaries: have a dictionary of batches for each original key. This can be made to avoid creating tensors if we provide our own function for collating.
+* PADDING/MASKING: this needs to be done by our own collate function in the dataloader! 
+  * NOTE:we even need to pad if we use the Pytorch padded sequence stuff, but  we can already
+    pass on the mask or sequence lengths to make it easuer to do that in the Module!
 
 ## Dictionaries/vocab/embeddings
 
@@ -29,3 +32,9 @@
 ## Hyperparameter search, experiment logging, experiment planning etc.
 
 * check if we should use/support some AutoML (which)
+
+## Misc Notes
+
+* Consider supporting batch normalization:
+  * https://arxiv.org/abs/1603.09025
+  * https://github.com/jihunchoi/recurrent-batch-normalization-pytorch
