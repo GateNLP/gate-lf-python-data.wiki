@@ -12,6 +12,10 @@
     Instances are just maps, handle how we use or process them by convention and possibly differently 
     depending on situation.  The metadata is stored elsewhere, connected through just the feature name (??)
 
+## Batch representation
+
+* Batch representation should be what the PytorchDataloader does by default with instances that are dictionaries: have a dictionary of batches for each original key. This can be made to avoid creating tensors if we provide our own function for collating.
+
 ## Dictionaries/vocab/embeddings
 
 * try to follow common conventions, make stuff from other libraries (GenSim, Sklearn, ..) at least usable. 
